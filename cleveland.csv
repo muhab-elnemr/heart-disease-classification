@@ -1,4 +1,4 @@
-age,sex,chest pain type,Resting Blood Pressure,Serum Cholestrol,fasting blood sugar,Max heart rate achieved,resting ecg,Exercise induced angina,ST depression induced by exercise relative to rest,Peak exercise ST segment,Number of major vessels (0–3) colored by flourosopy,Thal,Diagnosis of heart disease
+age,sex,chest pain type,Resting Blood Pressure,Serum Cholestrol,fasting blood sugar,Max heart rate achieved,resting ecg,Exercise induced angina,ST depression induced by exercise relative to rest,Peak exercise ST segment,Number of major vessels (0â€“3) colored by flourosopy,Thal,Diagnosis of heart disease
 63,1,1,145,233,1,2,150,0,2.3,3,0,6,0
 67,3,4,160,286,0,2,108,1,1.5,2,3,3,2
 67,1,4,120,229,0,2,129,1,2.6,2,2,7,1
